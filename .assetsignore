@@ -1,0 +1,10 @@
+.git
+.gitignore
+.wrangler
+.trio
+.assetsignore
+wrangler.jsonc
+README.md
+NOTICE
+LICENSE
+node_modules
