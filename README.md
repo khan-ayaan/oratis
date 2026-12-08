@@ -31,7 +31,7 @@ Oratis was built with [Trio](https://github.com/khan-ayaan/trio): Claude Code wr
 
 ## Deploying
 
-The site runs on Cloudflare. To deploy: `npx wrangler deploy`.
+The site runs on Cloudflare. Every push to `main` deploys it automatically (Cloudflare Workers Builds). To deploy by hand: `npx wrangler deploy`.
 
 ## License
 
